@@ -5,23 +5,23 @@
 class Jigyll < Formula
   desc "Go clone of the Jekyll static site generator"
   homepage "https://src.r2ware.dev/reid/jigyll"
-  version "1.15.2"
+  version "1.16.0"
   license "MIT"
 
   depends_on "dart-sass"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://src.r2ware.dev/reid/jigyll/releases/download/v1.15.2/jigyll_Darwin_x86_64v1.tar.gz"
-      sha256 "7ace34d0be21ba8cb5143c89cb8206d9fdfc0e5774f5bdf2c6220e7eed37fd6c"
+      url "https://src.r2ware.dev/reid/jigyll/releases/download/v1.16.0/jigyll_Darwin_x86_64v1.tar.gz"
+      sha256 "a5cc301ae6d7e006b2471e8a50336ce542cbafc81672a21ef9cf43d4e88360a9"
 
       define_method(:install) do
         bin.install "jigyll"
       end
     end
     if Hardware::CPU.arm?
-      url "https://src.r2ware.dev/reid/jigyll/releases/download/v1.15.2/jigyll_Darwin_arm64.tar.gz"
-      sha256 "4cdb1042051c80a99292a0e651cff8cc5b33e80243c4479222423dbee047b44c"
+      url "https://src.r2ware.dev/reid/jigyll/releases/download/v1.16.0/jigyll_Darwin_arm64.tar.gz"
+      sha256 "cc642370ca6b783ec4f35bb227fadaa9c1bfc33e8a95ecd560b6f50101009502"
 
       define_method(:install) do
         bin.install "jigyll"
@@ -31,22 +31,22 @@ class Jigyll < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://src.r2ware.dev/reid/jigyll/releases/download/v1.15.2/jigyll_Linux_x86_64v1.tar.gz"
-      sha256 "c3a4376230e0446028f6a8f2e687a2782927445223ddeb9f1b6753923e9fd85b"
+      url "https://src.r2ware.dev/reid/jigyll/releases/download/v1.16.0/jigyll_Linux_x86_64v1.tar.gz"
+      sha256 "865fcb01a5b97d9cf9defe46ca61bf2db4799d1854cc4e32ecbd49817681b76c"
       define_method(:install) do
         bin.install "jigyll"
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://src.r2ware.dev/reid/jigyll/releases/download/v1.15.2/jigyll_Linux_armv6.tar.gz"
-      sha256 "4da4b8ad6c03e830358914a044feb7b3a7c366b73380efe0e8f77323adec3c00"
+      url "https://src.r2ware.dev/reid/jigyll/releases/download/v1.16.0/jigyll_Linux_armv6.tar.gz"
+      sha256 "2b173cabd0c69a6a07351a374bbdfae8ce145c0fb65653371036f2e64ae71df8"
       define_method(:install) do
         bin.install "jigyll"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://src.r2ware.dev/reid/jigyll/releases/download/v1.15.2/jigyll_Linux_arm64.tar.gz"
-      sha256 "ce2e8a77488507c37797fd1c5134866efdd30a758cea63112e0f7b2da0746f91"
+      url "https://src.r2ware.dev/reid/jigyll/releases/download/v1.16.0/jigyll_Linux_arm64.tar.gz"
+      sha256 "6645b8e731cad8f676c9e962204ed30af84c274c71dcf38c99dbe6ff46281fe4"
       define_method(:install) do
         bin.install "jigyll"
       end
