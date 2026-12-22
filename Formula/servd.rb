@@ -5,21 +5,21 @@
 class Servd < Formula
   desc "Run and manage many local dev servers at once."
   homepage "https://github.com/reidransom/servd"
-  version "0.8.0"
+  version "0.8.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/reidransom/servd/releases/download/v0.8.0/servd_Darwin_x86_64.tar.gz"
-      sha256 "6c4c5cfba5f5360d5dbcf41c852ff514616c65b07091ae18decc03eea30ee9f6"
+      url "https://github.com/reidransom/servd/releases/download/v0.8.1/servd_Darwin_x86_64.tar.gz"
+      sha256 "7ea7c6cf3a2748fb6a8ed347c58f20333efe188595b71562de8762cecda49a0a"
 
       define_method(:install) do
         bin.install "servd"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/reidransom/servd/releases/download/v0.8.0/servd_Darwin_arm64.tar.gz"
-      sha256 "5ff107ab9114279c0bb45fb104984b70564275d6f6aa150ec36f5b877fc47b91"
+      url "https://github.com/reidransom/servd/releases/download/v0.8.1/servd_Darwin_arm64.tar.gz"
+      sha256 "8cb0a8b3b5e61935dcf26c106d4662e52bdd56bf1b25532aba968b4f5dfbcbc1"
 
       define_method(:install) do
         bin.install "servd"
@@ -29,15 +29,15 @@ class Servd < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/reidransom/servd/releases/download/v0.8.0/servd_Linux_x86_64.tar.gz"
-      sha256 "3032a38de0b21ac9098c35822b4b0d780ac47003cecb042518158c09d3c4cd7a"
+      url "https://github.com/reidransom/servd/releases/download/v0.8.1/servd_Linux_x86_64.tar.gz"
+      sha256 "95c08863f6f7eaf4edc2181ee771bad5e34d94b7bbc7bbe60f2e35fe6120fea9"
       define_method(:install) do
         bin.install "servd"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/reidransom/servd/releases/download/v0.8.0/servd_Linux_arm64.tar.gz"
-      sha256 "288c06368bfacfcfa9ade643244b1554e6b7d3e2f7933fd76157ae74974934f0"
+      url "https://github.com/reidransom/servd/releases/download/v0.8.1/servd_Linux_arm64.tar.gz"
+      sha256 "d897ca201b5e18706a5177cf88e97e6d8f55abc39b5fb38dcd6c85d2defe9c55"
       define_method(:install) do
         bin.install "servd"
       end
